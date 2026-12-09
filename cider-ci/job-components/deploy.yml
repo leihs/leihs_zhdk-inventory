@@ -82,7 +82,8 @@ context:
             ./bin/build
 
         deploy:
-          timeout: 30 Minutes
+          # the PostgreSQL upgrade (dump and restore) alone takes about 40 minutes
+          timeout: 3 Hours
           start_when:
             pre-build_passed:
               script_key: pre-build
