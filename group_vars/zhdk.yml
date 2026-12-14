@@ -18,3 +18,6 @@ leihs_virtual_hosts:
 
 zhdk_prtg_url: NULL # NULL for deployment to test / staging environment, set in prod hostvar 
 zhdk_zapi_key: '{{zapi_key_dev}}' # set to dev key for deployment to test / staging environment, set to prod key in prod hostvar
+# TOTP second factor: required for admins and system admins signing in with a
+# password (none, admins or all); the secret is in zhdk_secrets.yml
+leihs_my_totp_required_for: admins
