@@ -36,7 +36,7 @@ context:
             ./bin/unlock
 
         pre-install-ruby:
-          exclusive_executor_resource: asdf-ruby
+          exclusive_executor_resource: ruby-setup
           timeout: 20 Minutes
           body: |
             #!/usr/bin/env bash
@@ -45,7 +45,7 @@ context:
             ./bin/env/ruby-setup
 
         pre-install-nodejs:
-          exclusive_executor_resource: asdf-nodejs
+          exclusive_executor_resource: nodejs-setup
           timeout: 20 Minutes
           body: |
             #!/usr/bin/env bash
@@ -54,7 +54,7 @@ context:
             ./bin/env/nodejs-setup
 
         pre-install-python:
-          exclusive_executor_resource: asdf-python
+          exclusive_executor_resource: python-setup
           timeout: 20 Minutes
           body: |
             #!/usr/bin/env bash
