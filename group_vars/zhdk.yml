@@ -21,3 +21,9 @@ zhdk_zapi_key: '{{zapi_key_dev}}' # set to dev key for deployment to test / stag
 # TOTP second factor: required for admins and system admins signing in with a
 # password (none, admins or all); the secret is in zhdk_secrets.yml
 leihs_my_totp_required_for: admins
+
+# webstats (awstats) at /webstats; disabled for the dev hosts in dev.yml;
+# the password is in zhdk_secrets.yml
+webstats_enabled: true
+webstats_passwords_set:
+  webstats: "{{zhdk_webstats_password}}"

@@ -1,1 +1,4 @@
 publish_lending: True
+
+# no webstats (awstats) on the dev hosts
+webstats_enabled: false
