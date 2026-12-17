@@ -2,3 +2,7 @@ publish_lending: True
 
 # no webstats (awstats) on the dev hosts
 webstats_enabled: false
+
+# PostgreSQL major upgrade: drop the old database instead of migrating it; the
+# dev hosts lack the disk space and get restored from the prod dump anyway
+postgres_upgrade_discard_old_data: true
