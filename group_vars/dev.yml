@@ -1,5 +1,8 @@
 publish_lending: True
 
+leihs_instance_banner_text: "DEV SERVER – NOT FOR PRODUCTIVE USE"
+leihs_instance_banner_color: red
+
 # no webstats (awstats) on the dev hosts
 webstats_enabled: false
 

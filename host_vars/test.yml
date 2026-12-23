@@ -7,6 +7,9 @@ reverse_proxy_custom_config: |
   ProxyPass /authenticators/ms-open-id/zhdkaad http://localhost:3434/authenticators/ms-open-id/zhdkaad nocanon retry=0
   ProxyPass /zhdk-agw     http://localhost:3333/zhdk-agw	  nocanon retry=0
 
+leihs_instance_banner_text: "TEST SERVER – NOT FOR PRODUCTIVE USE"
+leihs_instance_banner_color: red
+
 leihs_send_mails: Yes
 
 zhdkaad_client_id: b6d7c311-51bf-4acc-b676-ad33c41c1612
